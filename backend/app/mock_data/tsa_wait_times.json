@@ -1,0 +1,53 @@
+{
+    "PHX": {
+      "airport": "PHX",
+      "updated_at": "2026-01-10T16:30:00Z",
+      "checkpoints": [
+        {
+          "name": "Terminal 4 - Standard",
+          "line_type": "standard",
+          "wait_minutes_range": "15-30"
+        },
+        {
+          "name": "Terminal 4 - PreCheck",
+          "line_type": "precheck",
+          "wait_minutes_range": "5-10"
+        }
+      ]
+    },
+  
+    "JFK": {
+      "airport": "JFK",
+      "updated_at": "2026-01-10T16:20:00Z",
+      "checkpoints": [
+        {
+          "name": "Terminal 5 - Standard",
+          "line_type": "standard",
+          "wait_minutes_range": "25-40"
+        },
+        {
+          "name": "Terminal 5 - PreCheck",
+          "line_type": "precheck",
+          "wait_minutes_range": "10-15"
+        }
+      ]
+    },
+  
+    "LAX": {
+      "airport": "LAX",
+      "updated_at": "2026-01-10T16:10:00Z",
+      "checkpoints": [
+        {
+          "name": "Terminal 3 - Standard",
+          "line_type": "standard",
+          "wait_minutes_range": "30-45"
+        },
+        {
+          "name": "Terminal 3 - PreCheck",
+          "line_type": "precheck",
+          "wait_minutes_range": "15-20"
+        }
+      ]
+    }
+  }
+  
