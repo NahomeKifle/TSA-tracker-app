@@ -1,5 +1,5 @@
 from flask import Blueprint, request, jsonify
-from app.services.tsa_service import fetch_confirmed_wait_times, TsaApiError
+from app.services.tsa_service import fetch_normalized_wait_times, TsaApiError
 
 tsa_bp = Blueprint("tsa", __name__)
 
@@ -10,7 +10,7 @@ def get_tsa_wait():
         return jsonify({"error": "airport query parameter is required"}), 400
 
     try:
-        data = fetch_confirmed_wait_times(airport)
+        data = fetch_normalized_wait_times(airport)
         return jsonify(data), 200
     except TsaApiError as e:
         msg = str(e)
